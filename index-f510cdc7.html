@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hrishiman Arya | ECE at UT Austin</title>
+  <meta name="description" content="Hrishiman Arya, an ECE student at UT Austin working on robotics, embedded systems, and digital hardware.">
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #fffdf9;
+      --ink: #221d1b;
+      --muted: #59534f;
+      --line: #ded7d1;
+      --accent: #873818;
+      --accent-light: #f5eae1;
+      --mono: ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", monospace;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font: 1rem/1.6 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    .wrap {
+      width: min(100% - 2.5rem, 54rem);
+      margin-inline: auto;
+    }
+
+    h1, h2, h3, p { margin: 0; }
+    h2, h3 { line-height: 1.25; }
+
+    a { color: var(--accent); text-underline-offset: .25em; }
+    a:hover { text-decoration-thickness: 2px; }
+    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+
+    .skip {
+      position: absolute;
+      top: .5rem;
+      left: .5rem;
+      padding: .5rem .75rem;
+      background: var(--paper);
+      transform: translateY(-160%);
+    }
+    .skip:focus { transform: none; }
+
+    .hero {
+      display: grid;
+      gap: 2rem;
+      align-items: center;
+      padding-block: clamp(2.5rem, 8vw, 5rem) 2.75rem;
+      border-top: 4px solid var(--accent);
+    }
+
+    .eyebrow, .section-label, .meta, .status {
+      font: 600 .8rem/1.5 var(--mono);
+      letter-spacing: .035em;
+    }
+
+    .eyebrow, .section-label { color: var(--accent); }
+
+    h1 {
+      margin-block: .5rem .75rem;
+      font-size: clamp(2.2rem, 7vw, 4.35rem);
+      line-height: 1;
+      letter-spacing: -.065em;
+    }
+
+    .intro { font-size: 1.0625rem; color: var(--muted); }
+    .links { display: flex; flex-wrap: wrap; gap: 0 1.25rem; margin-top: .65rem; }
+    .links a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; }
+    .trace { display: none; width: 100%; }
+
+    .section {
+      display: grid;
+      gap: .875rem;
+      padding-block: 1.65rem;
+      border-top: 1px solid var(--line);
+    }
+
+    .section-label { text-transform: uppercase; }
+    .entries { display: grid; gap: 1.35rem; min-width: 0; }
+    h3 { font-size: 1.075rem; font-weight: 700; }
+    .meta { color: var(--muted); margin-top: .25rem; }
+    .body-text { max-width: 61ch; margin-top: .5rem; color: var(--muted); }
+
+    .project {
+      padding: 1rem 1.1rem;
+      border: 1px solid var(--line);
+      border-left: 3px solid var(--accent);
+      border-radius: .375rem;
+    }
+
+    .project-head { display: flex; align-items: center; flex-wrap: wrap; gap: .5rem .75rem; }
+    .status { padding: .15rem .45rem; border-radius: .25rem; background: var(--accent-light); color: var(--accent); }
+
+    .skills { display: flex; flex-wrap: wrap; gap: .4rem; list-style: none; padding: 0; margin: 0; }
+    .skills li { padding: .2rem .6rem; border: 1px solid var(--line); border-radius: .25rem; font-size: .875rem; }
+
+    footer {
+      padding-block: 1.15rem 2.25rem;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font: .8rem/1.5 var(--mono);
+    }
+
+    @media (min-width: 44rem) {
+      .hero { grid-template-columns: 1fr 11.25rem; }
+      .trace { display: block; }
+      .section { grid-template-columns: 8.5rem 1fr; gap: 1.75rem; }
+      .section-label { padding-top: .15rem; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <div class="wrap">
+    <header class="hero">
+      <div>
+        <p class="eyebrow">UT Austin · Electrical &amp; Computer Engineering</p>
+        <h1>Hrishiman Arya</h1>
+        <p class="intro">I'm a first-year ECE student at UT Austin. I like building robots and designing chips.</p>
+        <nav class="links" aria-label="Profiles and contact">
+          <a href="https://github.com/hrishiman-dev">GitHub</a>
+          <a href="https://www.linkedin.com/in/hrishiman/">LinkedIn</a>
+          <a href="mailto:hrishiman.dev@gmail.com">Email</a>
+        </nav>
+      </div>
+      <!-- Decorative circuit trace. The page does not need any image files. -->
+      <svg class="trace" viewBox="0 0 180 126" aria-hidden="true" focusable="false">
+        <rect x=".5" y=".5" width="179" height="125" rx="8" fill="var(--accent-light)" stroke="var(--line)"/>
+        <g fill="none" stroke="var(--accent)" stroke-width="1.5" stroke-linejoin="round">
+          <path d="M30 37h25l15 15h56l16-16h11M30 63h123M30 89h25l15-15h56l16 16h11"/>
+          <g fill="var(--paper)">
+            <circle cx="27" cy="37" r="3"/><circle cx="27" cy="63" r="3"/><circle cx="27" cy="89" r="3"/>
+            <circle cx="156" cy="36" r="3"/><circle cx="156" cy="63" r="3"/><circle cx="156" cy="90" r="3"/>
+            <rect x="78" y="44" width="30" height="38" rx="3"/>
+          </g>
+          <path d="M87 58h12m-12 10h12"/>
+        </g>
+      </svg>
+    </header>
+
+    <main id="content">
+      <section class="section" aria-labelledby="education">
+        <h2 class="section-label" id="education">Education</h2>
+        <div>
+          <h3>The University of Texas at Austin</h3>
+          <p class="meta">B.S. Electrical and Computer Engineering · Graduating 2029</p>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="experience">
+        <h2 class="section-label" id="experience">Experience</h2>
+        <div class="entries">
+          <article>
+            <h3>Texas Humanoids</h3>
+            <p class="meta">Embedded team</p>
+            <p class="body-text">I work on CAN bus, actuator control, and PCB design in KiCad. Our team built Bob, our first robot, which balances and walks using machine learning. Team sponsors include AMD and Apptronik.</p>
+          </article>
+          <article>
+            <h3>ECLAIR Robotics</h3>
+            <p class="meta">Eye Tracker (ET)</p>
+            <p class="body-text">The robotic arm moves in response to ML-based pupil tracking. I'm working on mapping gaze to real-world arm movement and tracking head rotation with AprilTags.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="projects">
+        <h2 class="section-label" id="projects">Projects</h2>
+        <div class="entries">
+          <!-- Copy this article to add a project. Add a repo or demo link once it exists. -->
+          <article class="project">
+            <div class="project-head">
+              <h3>RISC-V CPU in Verilog</h3>
+              <p class="status">In progress</p>
+            </div>
+            <p class="body-text">I'm starting with a single-cycle CPU in simulation, then plan to add pipelining and a cache.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="skills">
+        <h2 class="section-label" id="skills">Skills</h2>
+        <ul class="skills" role="list">
+          <li>C/C++</li><li>Python</li><li>Java</li><li>JavaScript</li>
+          <li>Circuit Analysis</li><li>Robotics</li><li>Fusion 360</li><li>Onshape</li>
+          <li>Git</li><li>KiCad</li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>Hrishiman Arya</footer>
+  </div>
+</body>
+</html>
