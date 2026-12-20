@@ -96,6 +96,7 @@
     }
 
     .project-head { display: flex; align-items: center; flex-wrap: wrap; gap: .5rem .75rem; }
+    .project-link { font-size: .875rem; font-weight: 600; }
     .status { padding: .15rem .45rem; border-radius: .25rem; background: var(--accent-light); color: var(--accent); }
 
     .skills { display: flex; flex-wrap: wrap; gap: .4rem; list-style: none; padding: 0; margin: 0; }
@@ -121,9 +122,9 @@
   <div class="wrap">
     <header class="hero">
       <div>
-        <p class="eyebrow">UT Austin · Electrical &amp; Computer Engineering</p>
+        <p class="eyebrow">ECE @ UT Austin</p>
         <h1>Hrishiman Arya</h1>
-        <p class="intro">I'm a first-year ECE student at UT Austin. I like building robots and designing chips.</p>
+        <p class="intro">Robot builder, chip designer in training, card magician.</p>
         <nav class="links" aria-label="Profiles and contact">
           <a href="https://github.com/hrishiman-dev">GitHub</a>
           <a href="https://www.linkedin.com/in/hrishiman/">LinkedIn</a>
@@ -160,12 +161,12 @@
           <article>
             <h3>Texas Humanoids</h3>
             <p class="meta">Embedded team</p>
-            <p class="body-text">I work on CAN bus, actuator control, and PCB design in KiCad. Our team built Bob, our first robot, which balances and walks using machine learning. Team sponsors include AMD and Apptronik.</p>
+            <p class="body-text">I work on CAN bus, actuator control, and PCB design in KiCad. Our team built Bob, a humanoid that uses machine learning to balance and walk. AMD and Apptronik are among our team sponsors.</p>
           </article>
           <article>
             <h3>ECLAIR Robotics</h3>
             <p class="meta">Eye Tracker (ET)</p>
-            <p class="body-text">The robotic arm moves in response to ML-based pupil tracking. I'm working on mapping gaze to real-world arm movement and tracking head rotation with AprilTags.</p>
+            <p class="body-text">We use machine learning to track pupils and move a physical robotic arm based on where someone looks. I'm working on tracking head rotation with AprilTags and a camera mounted on the arm.</p>
           </article>
         </div>
       </section>
@@ -173,13 +174,20 @@
       <section class="section" aria-labelledby="projects">
         <h2 class="section-label" id="projects">Projects</h2>
         <div class="entries">
-          <!-- Copy this article to add a project. Add a repo or demo link once it exists. -->
           <article class="project">
             <div class="project-head">
-              <h3>RISC-V CPU in Verilog</h3>
+              <h3>RISC-V CPU</h3>
+              <p class="status">In progress</p>
+              <a class="project-link" href="https://github.com/hrishiman-dev/riscv-cpu" aria-label="RISC-V CPU repository on GitHub">GitHub</a>
+            </div>
+            <p class="body-text">I'm designing a 32-bit single-cycle CPU in Verilog, starting with the arithmetic logic unit (ALU). I'm using Icarus Verilog to simulate the design.</p>
+          </article>
+          <article class="project">
+            <div class="project-head">
+              <h3>HapticLink</h3>
               <p class="status">In progress</p>
             </div>
-            <p class="body-text">I'm starting with a single-cycle CPU in simulation, then plan to add pipelining and a cache.</p>
+            <p class="body-text">I'm designing a controller that moves a robotic gripper and lets you feel how hard it squeezes. The mechanism is still in CAD.</p>
           </article>
         </div>
       </section>
@@ -191,6 +199,13 @@
           <li>Circuit Analysis</li><li>Robotics</li><li>Fusion 360</li><li>Onshape</li>
           <li>Git</li><li>KiCad</li>
         </ul>
+      </section>
+      <section class="section" aria-labelledby="honors">
+        <h2 class="section-label" id="honors">Honors</h2>
+        <div>
+          <h3>Lockheed Martin CodeQuest</h3>
+          <p class="meta">4th place statewide</p>
+        </div>
       </section>
     </main>
 
